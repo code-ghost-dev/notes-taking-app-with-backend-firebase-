@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "929427447027",
+    "project_id": "crud-800d0",
+    "storage_bucket": "crud-800d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:929427447027:android:e9ae95bec687053aceab86",
+        "android_client_info": {
+          "package_name": "com.example.notes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLcSyEVZHxbc8zzfNhD7NA0SZib1hNsoE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
